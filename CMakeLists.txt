@@ -22,7 +22,7 @@ juce_add_plugin(Navi
     COMPANY_NAME "Studio1234"
     PLUGIN_MANUFACTURER_CODE Stud
     PLUGIN_CODE Navi
-    FORMATS VST3 Standalone
+    FORMATS VST3
     PRODUCT_NAME "NAVI"
     VST3_CATEGORIES Fx Distortion
     IS_SYNTH FALSE
